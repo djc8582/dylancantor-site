@@ -1,18 +1,18 @@
 {
  "users": {
-  "total": 2363,
+  "total": 2373,
   "age_dist": {
-   "18_21": 640,
-   "22_25": 518,
-   "26_30": 414,
-   "31_plus": 619
+   "18_21": 642,
+   "22_25": 519,
+   "26_30": 417,
+   "31_plus": 620
   },
-  "onboarded": 2101,
-  "signups_7d": 124,
-  "signups_30d": 890,
+  "onboarded": 2108,
+  "signups_7d": 114,
+  "signups_30d": 856,
   "top_schools": [
    {
-    "users": 179,
+    "users": 180,
     "school": "NYU"
    },
    {
@@ -33,7 +33,7 @@
    },
    {
     "users": 2,
-    "school": "Students"
+    "school": "Berklee"
    },
    {
     "users": 2,
@@ -41,7 +41,7 @@
    },
    {
     "users": 2,
-    "school": "Emerson"
+    "school": "Students"
    },
    {
     "users": 2,
@@ -61,18 +61,18 @@
    },
    {
     "users": 2,
+    "school": "SVA"
+   },
+   {
+    "users": 2,
     "school": "Pace"
    },
    {
     "users": 2,
-    "school": "SVA"
-   },
-   {
-    "users": 1,
-    "school": "Temple"
+    "school": "Emerson"
    }
   ],
-  "with_school": 255,
+  "with_school": 257,
   "schools_total": 55,
   "signups_by_month": [
    {
@@ -104,7 +104,7 @@
     "month": "2026-10"
    },
    {
-    "count": 830,
+    "count": 840,
     "month": "2026-11"
    }
   ]
@@ -115,12 +115,12 @@
  ],
  "activity": {
   "dau_7d_avg": 23,
-  "swipes_30d": 21783,
-  "messages_30d": 3312,
-  "applications_30d": 3332
+  "swipes_30d": 21598,
+  "messages_30d": 3250,
+  "applications_30d": 3225
  },
  "projects": {
-  "new_30d": 150,
+  "new_30d": 144,
   "top_tags": [
    {
     "tag": "film",
@@ -128,11 +128,11 @@
    },
    {
     "tag": "short film",
-    "count": 35
+    "count": 36
    },
    {
     "tag": "music",
-    "count": 34
+    "count": 35
    },
    {
     "tag": "collaboration",
@@ -199,22 +199,22 @@
     "count": 12
    },
    {
-    "tag": "crew",
+    "tag": "producer",
     "count": 11
    }
   ],
-  "public_active": 369,
-  "distinct_creators": 264
+  "public_active": 371,
+  "distinct_creators": 266
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 950514,
+   "reach_30d": 884791,
    "views_30d": 0,
-   "followers_total": 14061,
-   "last_synced_day": "2026-11-28",
+   "followers_total": 14079,
+   "last_synced_day": "2026-11-29",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-11-28T07:23:51.994595+00:00"
+ "generated_at": "2026-11-29T07:24:10.610426+00:00"
 }
