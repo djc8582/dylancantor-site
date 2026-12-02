@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2404,
+  "total": 2417,
   "age_dist": {
-   "18_21": 648,
-   "22_25": 523,
-   "26_30": 424,
-   "31_plus": 627
+   "18_21": 650,
+   "22_25": 525,
+   "26_30": 426,
+   "31_plus": 632
   },
-  "onboarded": 2131,
-  "signups_7d": 105,
-  "signups_30d": 869,
+  "onboarded": 2142,
+  "signups_7d": 96,
+  "signups_30d": 866,
   "top_schools": [
    {
     "users": 183,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 4,
+    "count": 17,
     "month": "2026-12"
    }
   ]
@@ -118,24 +118,24 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 20,
-  "swipes_30d": 21169,
-  "messages_30d": 3152,
-  "applications_30d": 3156
+  "dau_7d_avg": 18,
+  "swipes_30d": 21034,
+  "messages_30d": 3137,
+  "applications_30d": 3133
  },
  "projects": {
-  "new_30d": 143,
+  "new_30d": 141,
   "top_tags": [
    {
     "tag": "film",
-    "count": 58
-   },
-   {
-    "tag": "music",
-    "count": 35
+    "count": 57
    },
    {
     "tag": "short film",
+    "count": 36
+   },
+   {
+    "tag": "music",
     "count": 35
    },
    {
@@ -168,7 +168,7 @@
    },
    {
     "tag": "writers",
-    "count": 15
+    "count": 16
    },
    {
     "tag": "acting",
@@ -179,15 +179,19 @@
     "count": 13
    },
    {
+    "tag": "filmmaking",
+    "count": 13
+   },
+   {
+    "tag": "filming",
+    "count": 12
+   },
+   {
     "tag": "filmmaker",
     "count": 12
    },
    {
     "tag": "performance",
-    "count": 12
-   },
-   {
-    "tag": "filming",
     "count": 12
    },
    {
@@ -199,26 +203,22 @@
     "count": 12
    },
    {
-    "tag": "filmmaking",
-    "count": 12
-   },
-   {
     "tag": "band",
     "count": 12
    }
   ],
-  "public_active": 375,
-  "distinct_creators": 269
+  "public_active": 377,
+  "distinct_creators": 270
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 859220,
+   "reach_30d": 863337,
    "views_30d": 0,
-   "followers_total": 14109,
-   "last_synced_day": "2026-12-01",
+   "followers_total": 14123,
+   "last_synced_day": "2026-12-02",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-01T07:23:45.451376+00:00"
+ "generated_at": "2026-12-02T07:23:59.253601+00:00"
 }
