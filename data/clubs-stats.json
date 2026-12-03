@@ -1,18 +1,18 @@
 {
  "users": {
-  "total": 2417,
+  "total": 2546,
   "age_dist": {
-   "18_21": 650,
-   "22_25": 525,
-   "26_30": 426,
-   "31_plus": 632
+   "18_21": 658,
+   "22_25": 555,
+   "26_30": 452,
+   "31_plus": 686
   },
-  "onboarded": 2142,
-  "signups_7d": 96,
-  "signups_30d": 866,
+  "onboarded": 2253,
+  "signups_7d": 211,
+  "signups_30d": 881,
   "top_schools": [
    {
-    "users": 183,
+    "users": 184,
     "school": "NYU"
    },
    {
@@ -25,15 +25,19 @@
    },
    {
     "users": 3,
-    "school": "Pratt"
+    "school": "U"
    },
    {
     "users": 3,
     "school": "The New School"
    },
    {
+    "users": 3,
+    "school": "Pratt"
+   },
+   {
     "users": 2,
-    "school": "Berklee"
+    "school": "Pace"
    },
    {
     "users": 2,
@@ -49,10 +53,6 @@
    },
    {
     "users": 2,
-    "school": "U"
-   },
-   {
-    "users": 2,
     "school": "USC"
    },
    {
@@ -65,15 +65,15 @@
    },
    {
     "users": 2,
-    "school": "Pace"
+    "school": "Berklee"
    },
    {
     "users": 2,
     "school": "Emerson"
    }
   ],
-  "with_school": 260,
-  "schools_total": 55,
+  "with_school": 264,
+  "schools_total": 57,
   "signups_by_month": [
    {
     "count": 71,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 17,
+    "count": 146,
     "month": "2026-12"
    }
   ]
@@ -118,21 +118,21 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 18,
-  "swipes_30d": 21034,
-  "messages_30d": 3137,
-  "applications_30d": 3133
+  "dau_7d_avg": 27,
+  "swipes_30d": 20712,
+  "messages_30d": 2967,
+  "applications_30d": 2893
  },
  "projects": {
-  "new_30d": 141,
+  "new_30d": 142,
   "top_tags": [
    {
     "tag": "film",
-    "count": 57
+    "count": 58
    },
    {
     "tag": "short film",
-    "count": 36
+    "count": 39
    },
    {
     "tag": "music",
@@ -140,7 +140,7 @@
    },
    {
     "tag": "collaboration",
-    "count": 30
+    "count": 32
    },
    {
     "tag": "actors",
@@ -148,11 +148,11 @@
    },
    {
     "tag": "writing",
-    "count": 25
+    "count": 26
    },
    {
     "tag": "comedy",
-    "count": 23
+    "count": 24
    },
    {
     "tag": "storytelling",
@@ -164,19 +164,31 @@
    },
    {
     "tag": "actor",
+    "count": 18
+   },
+   {
+    "tag": "photography",
     "count": 17
+   },
+   {
+    "tag": "musician",
+    "count": 17
+   },
+   {
+    "tag": "filmmaker",
+    "count": 16
    },
    {
     "tag": "writers",
     "count": 16
    },
    {
-    "tag": "acting",
+    "tag": "documentary",
     "count": 14
    },
    {
-    "tag": "documentary",
-    "count": 13
+    "tag": "acting",
+    "count": 14
    },
    {
     "tag": "filmmaking",
@@ -184,41 +196,29 @@
    },
    {
     "tag": "filming",
-    "count": 12
+    "count": 13
    },
    {
-    "tag": "filmmaker",
-    "count": 12
+    "tag": "director",
+    "count": 13
    },
    {
     "tag": "performance",
     "count": 12
-   },
-   {
-    "tag": "musician",
-    "count": 12
-   },
-   {
-    "tag": "writer",
-    "count": 12
-   },
-   {
-    "tag": "band",
-    "count": 12
    }
   ],
-  "public_active": 377,
-  "distinct_creators": 270
+  "public_active": 394,
+  "distinct_creators": 282
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 863337,
+   "reach_30d": 861091,
    "views_30d": 0,
-   "followers_total": 14123,
-   "last_synced_day": "2026-12-02",
+   "followers_total": 14460,
+   "last_synced_day": "2026-12-03",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-02T07:23:59.253601+00:00"
+ "generated_at": "2026-12-03T07:24:07.611685+00:00"
 }
