@@ -1,22 +1,22 @@
 {
  "users": {
-  "total": 2635,
+  "total": 2656,
   "age_dist": {
-   "18_21": 665,
-   "22_25": 567,
-   "26_30": 469,
-   "31_plus": 733
+   "18_21": 666,
+   "22_25": 570,
+   "26_30": 473,
+   "31_plus": 744
   },
-  "onboarded": 2332,
-  "signups_7d": 288,
-  "signups_30d": 882,
+  "onboarded": 2350,
+  "signups_7d": 295,
+  "signups_30d": 852,
   "top_schools": [
    {
     "users": 184,
     "school": "NYU"
    },
    {
-    "users": 9,
+    "users": 10,
     "school": "Student"
    },
    {
@@ -72,7 +72,7 @@
     "school": "Emerson"
    }
   ],
-  "with_school": 266,
+  "with_school": 267,
   "schools_total": 57,
   "signups_by_month": [
    {
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 235,
+    "count": 256,
     "month": "2026-12"
    }
   ]
@@ -119,12 +119,12 @@
  ],
  "activity": {
   "dau_7d_avg": 34,
-  "swipes_30d": 20556,
-  "messages_30d": 2777,
-  "applications_30d": 2667
+  "swipes_30d": 19931,
+  "messages_30d": 2689,
+  "applications_30d": 2549
  },
  "projects": {
-  "new_30d": 138,
+  "new_30d": 133,
   "top_tags": [
    {
     "tag": "film",
@@ -132,7 +132,7 @@
    },
    {
     "tag": "short film",
-    "count": 39
+    "count": 40
    },
    {
     "tag": "music",
@@ -140,14 +140,14 @@
    },
    {
     "tag": "collaboration",
-    "count": 32
-   },
-   {
-    "tag": "actors",
-    "count": 26
+    "count": 33
    },
    {
     "tag": "writing",
+    "count": 26
+   },
+   {
+    "tag": "actors",
     "count": 26
    },
    {
@@ -163,11 +163,11 @@
     "count": 20
    },
    {
-    "tag": "discussion",
-    "count": 19
+    "tag": "musician",
+    "count": 20
    },
    {
-    "tag": "musician",
+    "tag": "discussion",
     "count": 19
    },
    {
@@ -176,7 +176,7 @@
    },
    {
     "tag": "filmmaker",
-    "count": 16
+    "count": 17
    },
    {
     "tag": "writers",
@@ -199,7 +199,7 @@
     "count": 13
    },
    {
-    "tag": "filming",
+    "tag": "writer",
     "count": 13
    },
    {
@@ -207,18 +207,18 @@
     "count": 13
    }
   ],
-  "public_active": 404,
-  "distinct_creators": 292
+  "public_active": 407,
+  "distinct_creators": 295
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 839914,
+   "reach_30d": 833850,
    "views_30d": 0,
-   "followers_total": 14707,
-   "last_synced_day": "2026-12-04",
+   "followers_total": 14872,
+   "last_synced_day": "2026-12-05",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-04T07:23:38.953496+00:00"
+ "generated_at": "2026-12-05T07:23:48.357282+00:00"
 }
