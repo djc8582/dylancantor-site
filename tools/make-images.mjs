@@ -24,6 +24,8 @@ const SPEC = {
   "logo-ircam.png":             { w: [96, 174], ui: true },
   "logo-euler.png":             { w: [96, 174], ui: true },
   "logo-biophony.png":          { w: [96, 174], ui: true },
+  "logo-jamboree.png":          { w: [96, 174], ui: true },
+  "logo-signal-zoo.png":        { w: [96, 174], ui: true },
   "ifeellike-spectrogram.png":  { w: [600, 900, 1200], ui: true, q: 60 },
 };
 for (const f of readdirSync("img")) if (/^clubs-store-/.test(f)) SPEC[f] = { w: [310, 465, 620], ui: true };
