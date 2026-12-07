@@ -1,14 +1,14 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Biophony: Spatial Audio Chorus Instrument for iOS — Dylan Cantor</title>
-<meta name="description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs. Designed and engineered solo by Dylan Cantor.">
+<meta name="description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs.">
 <meta name="author" content="Dylan Cantor">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://dylancantor.com/biophony/">
 <meta property="og:site_name" content="Dylan Cantor">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Biophony: Spatial Audio Chorus Instrument for iOS — Dylan Cantor">
-<meta property="og:description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs. Designed and engineered solo by Dylan Cantor.">
+<meta property="og:description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs.">
 <meta property="og:url" content="https://dylancantor.com/biophony/">
 <meta property="og:image" content="https://dylancantor.com/img/logo-biophony.png">
 <meta property="og:image:width" content="512">
@@ -17,7 +17,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Biophony: Spatial Audio Chorus Instrument for iOS — Dylan Cantor">
-<meta name="twitter:description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs. Designed and engineered solo by Dylan Cantor.">
+<meta name="twitter:description" content="Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs.">
 <meta name="twitter:image" content="https://dylancantor.com/img/logo-biophony.png">
 <meta name="twitter:image:alt" content="Biophony app icon: a painted tree cricket">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt">
@@ -30,7 +30,7 @@
    "@id": "https://dylancantor.com/biophony/",
    "url": "https://dylancantor.com/biophony/",
    "name": "Biophony: Spatial Audio Chorus Instrument for iOS — Dylan Cantor",
-   "description": "Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs. Designed and engineered solo by Dylan Cantor.",
+   "description": "Biophony: Bug Chorus is an iPhone AR instrument. You place frogs and crickets on your floor and walk through a chorus of coupled oscillators that falls into sync or takes turns on its own, rendered binaurally with measured HRTFs.",
    "isPartOf": {
     "@id": "https://dylancantor.com/#website"
    },
@@ -110,7 +110,6 @@
   <h1>Biophony</h1>
   <p class="lead">A chorus you walk into.</p>
   <div class="meta">
-    <span><b>Role</b><i>Sole designer and engineer</i></span>
     <span><b>Date</b><i>2026</i></span>
     <span><b>Platform</b><i>iOS &mdash; Swift, ARKit, AVAudioEngine, Accelerate</i></span>
     <span><b>Links</b><i><a href="#support">Support</a> &middot; <a href="/biophony/privacy/">Privacy policy</a></i></span>
@@ -142,7 +141,7 @@
   <ul class="points">
     <li>Every creature is an oscillator coupled to its neighbours through a <strong>phase-response curve</strong>. The sign of the curve decides whether a species syncs or alternates.</li>
     <li>The coupling is spatial. Neighbours pull harder when they are close, so the chorus forms local pockets and <strong>traveling waves</strong> rather than one global pulse.</li>
-    <li>I wrote the binaural render: <strong>measured MIT KEMAR HRIRs</strong> convolved per creature, with the measured interaural time difference applied as a fractional delay. ARKit only supplies where the phone is.</li>
+    <li>The binaural render is written in the app: <strong>measured MIT KEMAR HRIRs</strong> convolved per creature, with the measured interaural time difference applied as a fractional delay. ARKit only supplies where the phone is.</li>
     <li>Each call is <strong>synthesized from measurements</strong> of a field recording, and morphs continuously into an instrument as you turn up the Voice control.</li>
   </ul>
 
@@ -184,11 +183,11 @@
     <figure><picture><source type="image/avif" srcset="/opt/biophony-field-cricket.2c0f531a-128.avif 128w, /opt/biophony-field-cricket.2c0f531a-256.avif 256w" sizes="(max-width:720px) calc(33vw - 20px), 152px"><source type="image/webp" srcset="/opt/biophony-field-cricket.2c0f531a-128.webp 128w, /opt/biophony-field-cricket.2c0f531a-256.webp 256w" sizes="(max-width:720px) calc(33vw - 20px), 152px"><img src="/img/biophony-field-cricket.png?v22" width="256" height="256" alt="Painted field cricket" loading="lazy" decoding="async"></picture><figcaption>Field cricket &rarr; glockenspiel</figcaption></figure>
   </div>
 
-  <p>The creatures are painted procedurally by a script I wrote for the project, as animated sprite sheets in the style of a naturalist&rsquo;s plate. These are the idle frames.</p>
+  <p>The creatures are painted procedurally by a script made for the project, as animated sprite sheets in the style of a naturalist&rsquo;s plate. These are the idle frames.</p>
 
   <h2>Integration, not invention</h2>
 
-  <p>Every piece of this comes from published work: phase-response models of animal choruses, the Kuramoto order parameter as a coherence readout, HRTF rendering, and head movement as the cue that separates front from back. What I did was put them together carefully. The headless engine has unit tests covering the coupling, the traveling waves, and the render math. It makes no new scientific claim.</p>
+  <p>Every piece of this comes from published work: phase-response models of animal choruses, the Kuramoto order parameter as a coherence readout, HRTF rendering, and head movement as the cue that separates front from back. Biophony puts them together carefully. The headless engine has unit tests covering the coupling, the traveling waves, and the render math. It makes no new scientific claim.</p>
 
   <p>The coupling constants are tuned in simulation for now. The next step is fitting them to statistics measured from real chorus recordings: the order parameter, the distribution of intervals between calls, and who leads whom.</p>
 
