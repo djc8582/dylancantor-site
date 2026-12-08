@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2687,
+  "total": 2707,
   "age_dist": {
-   "18_21": 669,
-   "22_25": 577,
+   "18_21": 674,
+   "22_25": 581,
    "26_30": 481,
-   "31_plus": 757
+   "31_plus": 767
   },
-  "onboarded": 2381,
-  "signups_7d": 299,
-  "signups_30d": 800,
+  "onboarded": 2399,
+  "signups_7d": 303,
+  "signups_30d": 790,
   "top_schools": [
    {
     "users": 185,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 287,
+    "count": 307,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 36,
-  "swipes_30d": 18224,
-  "messages_30d": 2502,
-  "applications_30d": 2333
+  "dau_7d_avg": 35,
+  "swipes_30d": 17654,
+  "messages_30d": 2448,
+  "applications_30d": 2262
  },
  "projects": {
-  "new_30d": 125,
+  "new_30d": 124,
   "top_tags": [
    {
     "tag": "film",
@@ -151,16 +151,16 @@
     "count": 26
    },
    {
+    "tag": "photography",
+    "count": 25
+   },
+   {
     "tag": "storytelling",
     "count": 24
    },
    {
     "tag": "comedy",
     "count": 24
-   },
-   {
-    "tag": "photography",
-    "count": 23
    },
    {
     "tag": "discussion",
@@ -195,30 +195,30 @@
     "count": 14
    },
    {
+    "tag": "director",
+    "count": 14
+   },
+   {
     "tag": "recording",
     "count": 13
    },
    {
     "tag": "band",
     "count": 13
-   },
-   {
-    "tag": "filming",
-    "count": 13
    }
   ],
-  "public_active": 417,
-  "distinct_creators": 305
+  "public_active": 419,
+  "distinct_creators": 306
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 827129,
+   "reach_30d": 823351,
    "views_30d": 0,
-   "followers_total": 15110,
-   "last_synced_day": "2026-12-07",
+   "followers_total": 15192,
+   "last_synced_day": "2026-12-08",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-07T07:23:39.89768+00:00"
+ "generated_at": "2026-12-08T07:23:43.293343+00:00"
 }
