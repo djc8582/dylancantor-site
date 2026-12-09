@@ -1,18 +1,18 @@
 {
  "users": {
-  "total": 2707,
+  "total": 2723,
   "age_dist": {
-   "18_21": 674,
-   "22_25": 581,
-   "26_30": 481,
-   "31_plus": 767
+   "18_21": 679,
+   "22_25": 586,
+   "26_30": 482,
+   "31_plus": 770
   },
-  "onboarded": 2399,
-  "signups_7d": 303,
-  "signups_30d": 790,
+  "onboarded": 2413,
+  "signups_7d": 307,
+  "signups_30d": 743,
   "top_schools": [
    {
-    "users": 185,
+    "users": 186,
     "school": "NYU"
    },
    {
@@ -25,14 +25,6 @@
    },
    {
     "users": 3,
-    "school": "Pratt"
-   },
-   {
-    "users": 3,
-    "school": "U"
-   },
-   {
-    "users": 3,
     "school": "Columbia"
    },
    {
@@ -40,8 +32,12 @@
     "school": "The New School"
    },
    {
-    "users": 2,
-    "school": "Pace"
+    "users": 3,
+    "school": "Pratt"
+   },
+   {
+    "users": 3,
+    "school": "U"
    },
    {
     "users": 2,
@@ -49,7 +45,15 @@
    },
    {
     "users": 2,
+    "school": "SVA"
+   },
+   {
+    "users": 2,
     "school": "Students"
+   },
+   {
+    "users": 2,
+    "school": "Berklee"
    },
    {
     "users": 2,
@@ -61,19 +65,15 @@
    },
    {
     "users": 2,
-    "school": "SVA"
-   },
-   {
-    "users": 2,
-    "school": "Berklee"
+    "school": "Pace"
    },
    {
     "users": 2,
     "school": "Emerson"
    }
   ],
-  "with_school": 268,
-  "schools_total": 57,
+  "with_school": 270,
+  "schools_total": 58,
   "signups_by_month": [
    {
     "count": 71,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 307,
+    "count": 323,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 35,
-  "swipes_30d": 17654,
-  "messages_30d": 2448,
-  "applications_30d": 2262
+  "dau_7d_avg": 36,
+  "swipes_30d": 16777,
+  "messages_30d": 2263,
+  "applications_30d": 2012
  },
  "projects": {
-  "new_30d": 124,
+  "new_30d": 116,
   "top_tags": [
    {
     "tag": "film",
@@ -187,10 +187,6 @@
     "count": 16
    },
    {
-    "tag": "acting",
-    "count": 14
-   },
-   {
     "tag": "filmmaking",
     "count": 14
    },
@@ -199,26 +195,30 @@
     "count": 14
    },
    {
+    "tag": "acting",
+    "count": 14
+   },
+   {
     "tag": "recording",
     "count": 13
    },
    {
-    "tag": "band",
+    "tag": "writer",
     "count": 13
    }
   ],
-  "public_active": 419,
-  "distinct_creators": 306
+  "public_active": 418,
+  "distinct_creators": 305
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 823351,
+   "reach_30d": 817303,
    "views_30d": 0,
-   "followers_total": 15192,
-   "last_synced_day": "2026-12-08",
+   "followers_total": 15251,
+   "last_synced_day": "2026-12-09",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-08T07:23:43.293343+00:00"
+ "generated_at": "2026-12-09T07:23:35.371085+00:00"
 }
