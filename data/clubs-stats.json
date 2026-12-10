@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2723,
+  "total": 2735,
   "age_dist": {
-   "18_21": 679,
-   "22_25": 586,
-   "26_30": 482,
-   "31_plus": 770
+   "18_21": 680,
+   "22_25": 588,
+   "26_30": 484,
+   "31_plus": 776
   },
-  "onboarded": 2413,
-  "signups_7d": 307,
-  "signups_30d": 743,
+  "onboarded": 2424,
+  "signups_7d": 190,
+  "signups_30d": 730,
   "top_schools": [
    {
     "users": 186,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 323,
+    "count": 335,
     "month": "2026-12"
    }
   ]
@@ -118,17 +118,17 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 36,
-  "swipes_30d": 16777,
-  "messages_30d": 2263,
-  "applications_30d": 2012
+  "dau_7d_avg": 27,
+  "swipes_30d": 16083,
+  "messages_30d": 2100,
+  "applications_30d": 1893
  },
  "projects": {
-  "new_30d": 116,
+  "new_30d": 114,
   "top_tags": [
    {
     "tag": "film",
-    "count": 62
+    "count": 63
    },
    {
     "tag": "short film",
@@ -152,7 +152,7 @@
    },
    {
     "tag": "photography",
-    "count": 25
+    "count": 26
    },
    {
     "tag": "storytelling",
@@ -207,18 +207,18 @@
     "count": 13
    }
   ],
-  "public_active": 418,
-  "distinct_creators": 305
+  "public_active": 420,
+  "distinct_creators": 307
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 817303,
+   "reach_30d": 806314,
    "views_30d": 0,
-   "followers_total": 15251,
-   "last_synced_day": "2026-12-09",
+   "followers_total": 15301,
+   "last_synced_day": "2026-12-10",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-09T07:23:35.371085+00:00"
+ "generated_at": "2026-12-10T07:23:41.943727+00:00"
 }
