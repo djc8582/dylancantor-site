@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2735,
+  "total": 2754,
   "age_dist": {
-   "18_21": 680,
-   "22_25": 588,
-   "26_30": 484,
-   "31_plus": 776
+   "18_21": 686,
+   "22_25": 592,
+   "26_30": 488,
+   "31_plus": 779
   },
-  "onboarded": 2424,
-  "signups_7d": 190,
-  "signups_30d": 730,
+  "onboarded": 2440,
+  "signups_7d": 120,
+  "signups_30d": 719,
   "top_schools": [
    {
     "users": 186,
@@ -72,8 +72,8 @@
     "school": "Emerson"
    }
   ],
-  "with_school": 270,
-  "schools_total": 58,
+  "with_school": 271,
+  "schools_total": 59,
   "signups_by_month": [
    {
     "count": 71,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 335,
+    "count": 354,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 27,
-  "swipes_30d": 16083,
-  "messages_30d": 2100,
-  "applications_30d": 1893
+  "dau_7d_avg": 21,
+  "swipes_30d": 15356,
+  "messages_30d": 1942,
+  "applications_30d": 1725
  },
  "projects": {
-  "new_30d": 114,
+  "new_30d": 107,
   "top_tags": [
    {
     "tag": "film",
@@ -147,11 +147,11 @@
     "count": 27
    },
    {
-    "tag": "writing",
-    "count": 26
+    "tag": "photography",
+    "count": 27
    },
    {
-    "tag": "photography",
+    "tag": "writing",
     "count": 26
    },
    {
@@ -207,18 +207,18 @@
     "count": 13
    }
   ],
-  "public_active": 420,
-  "distinct_creators": 307
+  "public_active": 421,
+  "distinct_creators": 308
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 806314,
+   "reach_30d": 793265,
    "views_30d": 0,
-   "followers_total": 15301,
-   "last_synced_day": "2026-12-10",
+   "followers_total": 15344,
+   "last_synced_day": "2026-12-11",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-10T07:23:41.943727+00:00"
+ "generated_at": "2026-12-11T07:23:45.107002+00:00"
 }
