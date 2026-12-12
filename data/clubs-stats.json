@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2754,
+  "total": 2759,
   "age_dist": {
    "18_21": 686,
-   "22_25": 592,
-   "26_30": 488,
-   "31_plus": 779
+   "22_25": 593,
+   "26_30": 491,
+   "31_plus": 780
   },
-  "onboarded": 2440,
-  "signups_7d": 120,
-  "signups_30d": 719,
+  "onboarded": 2445,
+  "signups_7d": 104,
+  "signups_30d": 696,
   "top_schools": [
    {
     "users": 186,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 354,
+    "count": 359,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 21,
-  "swipes_30d": 15356,
-  "messages_30d": 1942,
-  "applications_30d": 1725
+  "dau_7d_avg": 19,
+  "swipes_30d": 14730,
+  "messages_30d": 1839,
+  "applications_30d": 1625
  },
  "projects": {
-  "new_30d": 107,
+  "new_30d": 104,
   "top_tags": [
    {
     "tag": "film",
@@ -213,12 +213,12 @@
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 793265,
+   "reach_30d": 775589,
    "views_30d": 0,
-   "followers_total": 15344,
-   "last_synced_day": "2026-12-11",
+   "followers_total": 15379,
+   "last_synced_day": "2026-12-12",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-11T07:23:45.107002+00:00"
+ "generated_at": "2026-12-12T07:23:58.563367+00:00"
 }
