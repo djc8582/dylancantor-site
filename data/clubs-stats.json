@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2759,
+  "total": 2774,
   "age_dist": {
-   "18_21": 686,
-   "22_25": 593,
-   "26_30": 491,
-   "31_plus": 780
+   "18_21": 690,
+   "22_25": 597,
+   "26_30": 494,
+   "31_plus": 783
   },
-  "onboarded": 2445,
+  "onboarded": 2459,
   "signups_7d": 104,
-  "signups_30d": 696,
+  "signups_30d": 682,
   "top_schools": [
    {
     "users": 186,
@@ -20,7 +20,7 @@
     "school": "Student"
    },
    {
-    "users": 6,
+    "users": 7,
     "school": "Fordham"
    },
    {
@@ -72,7 +72,7 @@
     "school": "Emerson"
    }
   ],
-  "with_school": 271,
+  "with_school": 272,
   "schools_total": 59,
   "signups_by_month": [
    {
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 359,
+    "count": 374,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 19,
-  "swipes_30d": 14730,
-  "messages_30d": 1839,
-  "applications_30d": 1625
+  "dau_7d_avg": 17,
+  "swipes_30d": 14578,
+  "messages_30d": 1737,
+  "applications_30d": 1560
  },
  "projects": {
-  "new_30d": 104,
+  "new_30d": 106,
   "top_tags": [
    {
     "tag": "film",
@@ -143,11 +143,11 @@
     "count": 33
    },
    {
-    "tag": "actors",
-    "count": 27
+    "tag": "photography",
+    "count": 28
    },
    {
-    "tag": "photography",
+    "tag": "actors",
     "count": 27
    },
    {
@@ -156,11 +156,11 @@
    },
    {
     "tag": "storytelling",
-    "count": 24
+    "count": 25
    },
    {
     "tag": "comedy",
-    "count": 24
+    "count": 25
    },
    {
     "tag": "discussion",
@@ -179,11 +179,11 @@
     "count": 17
    },
    {
-    "tag": "documentary",
-    "count": 16
+    "tag": "writers",
+    "count": 17
    },
    {
-    "tag": "writers",
+    "tag": "documentary",
     "count": 16
    },
    {
@@ -207,18 +207,18 @@
     "count": 13
    }
   ],
-  "public_active": 421,
-  "distinct_creators": 308
+  "public_active": 423,
+  "distinct_creators": 310
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 775589,
+   "reach_30d": 743753,
    "views_30d": 0,
-   "followers_total": 15379,
-   "last_synced_day": "2026-12-12",
+   "followers_total": 15411,
+   "last_synced_day": "2026-12-13",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-12T07:23:58.563367+00:00"
+ "generated_at": "2026-12-13T07:24:06.608446+00:00"
 }
