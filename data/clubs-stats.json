@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2774,
+  "total": 2784,
   "age_dist": {
-   "18_21": 690,
-   "22_25": 597,
+   "18_21": 691,
+   "22_25": 600,
    "26_30": 494,
-   "31_plus": 783
+   "31_plus": 787
   },
-  "onboarded": 2459,
-  "signups_7d": 104,
-  "signups_30d": 682,
+  "onboarded": 2467,
+  "signups_7d": 99,
+  "signups_30d": 672,
   "top_schools": [
    {
     "users": 186,
@@ -104,11 +104,11 @@
     "month": "2026-10"
    },
    {
-    "count": 868,
+    "count": 867,
     "month": "2026-11"
    },
    {
-    "count": 374,
+    "count": 385,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 17,
-  "swipes_30d": 14578,
-  "messages_30d": 1737,
-  "applications_30d": 1560
+  "dau_7d_avg": 16,
+  "swipes_30d": 14195,
+  "messages_30d": 1691,
+  "applications_30d": 1501
  },
  "projects": {
-  "new_30d": 106,
+  "new_30d": 104,
   "top_tags": [
    {
     "tag": "film",
@@ -140,7 +140,7 @@
    },
    {
     "tag": "collaboration",
-    "count": 33
+    "count": 34
    },
    {
     "tag": "photography",
@@ -175,11 +175,11 @@
     "count": 19
    },
    {
-    "tag": "filmmaker",
-    "count": 17
+    "tag": "writers",
+    "count": 18
    },
    {
-    "tag": "writers",
+    "tag": "filmmaker",
     "count": 17
    },
    {
@@ -207,18 +207,18 @@
     "count": 13
    }
   ],
-  "public_active": 423,
-  "distinct_creators": 310
+  "public_active": 425,
+  "distinct_creators": 311
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 743753,
+   "reach_30d": 648369,
    "views_30d": 0,
    "followers_total": 15411,
    "last_synced_day": "2026-12-13",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-13T07:24:06.608446+00:00"
+ "generated_at": "2026-12-14T07:23:40.87656+00:00"
 }
