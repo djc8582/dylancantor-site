@@ -10,16 +10,16 @@
 <meta property="og:title" content="Arcade Synth: Joystick Synthesizer on a Teensy — Dylan Cantor">
 <meta property="og:description" content="Arcade Synth is a hardware synthesizer built on a Teensy. An arcade joystick picks between eight melodic sequences, two buttons fire synthesized drums, and one knob sweeps a phaser, a resonant filter and a bitcrusher together. Digital Electronics final project at NYU.">
 <meta property="og:url" content="https://dylancantor.com/arcade-synth">
-<meta property="og:image" content="https://i.ytimg.com/vi/DSkokOsfgj8/hqdefault.jpg">
-<meta property="og:image:width" content="480">
-<meta property="og:image:height" content="360">
-<meta property="og:image:alt" content="The Arcade Synth: a Teensy on a breadboard with an arcade joystick, buttons and knobs">
+<meta property="og:image" content="https://dylancantor.com/img/arcade-synth.jpg">
+<meta property="og:image:width" content="352">
+<meta property="og:image:height" content="393">
+<meta property="og:image:alt" content="Dylan Cantor with the Arcade Synth: a breadboard, an arcade joystick and a small amp">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Arcade Synth: Joystick Synthesizer on a Teensy — Dylan Cantor">
 <meta name="twitter:description" content="Arcade Synth is a hardware synthesizer built on a Teensy. An arcade joystick picks between eight melodic sequences, two buttons fire synthesized drums, and one knob sweeps a phaser, a resonant filter and a bitcrusher together. Digital Electronics final project at NYU.">
-<meta name="twitter:image" content="https://i.ytimg.com/vi/DSkokOsfgj8/hqdefault.jpg">
-<meta name="twitter:image:alt" content="The Arcade Synth: a Teensy on a breadboard with an arcade joystick, buttons and knobs">
+<meta name="twitter:image" content="https://dylancantor.com/img/arcade-synth.jpg">
+<meta name="twitter:image:alt" content="Dylan Cantor with the Arcade Synth: a breadboard, an arcade joystick and a small amp">
 <link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt">
 <script type="application/ld+json">
 {
@@ -49,7 +49,7 @@
    },
    "primaryImageOfPage": {
     "@type": "ImageObject",
-    "url": "https://i.ytimg.com/vi/DSkokOsfgj8/hqdefault.jpg"
+    "url": "https://dylancantor.com/img/arcade-synth.jpg"
    }
   },
   {
@@ -75,7 +75,7 @@
    "@id": "https://dylancantor.com/arcade-synth#work",
    "name": "Arcade Synth",
    "description": "A hardware synthesizer on a Teensy with the Teensy Audio Library. An arcade joystick selects one of eight melodic sequences played by a sawtooth lead over a sawtooth bass, two buttons trigger synthesized kick and laser sounds, and three potentiometers shape the drums and sweep a phaser, a resonant filter and a bitcrusher.",
-   "image": "https://i.ytimg.com/vi/DSkokOsfgj8/hqdefault.jpg",
+   "image": "https://dylancantor.com/img/arcade-synth.jpg",
    "dateCreated": "2024-12",
    "creator": {
     "@id": "https://dylancantor.com/#person"
@@ -105,6 +105,12 @@
 }
 </script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="/fonts/archivo-latin.8f704806.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/jetbrains-mono-latin.18be4527.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v28">
+<style>
+.body-copy h3{font-size:17px;font-weight:600;letter-spacing:-.015em;color:var(--ink);margin:34px 0 10px}
+pre.wcode{font-family:"JetBrains Mono",monospace;font-size:12.5px;line-height:1.55;color:var(--ink-2);background:var(--raise);border:1px solid var(--rule-soft);border-radius:4px;padding:14px 16px;margin:18px 0 22px;overflow-x:auto;max-width:100%;tab-size:2}
+pre.wcode code{font:inherit;white-space:pre}
+details.wfull summary{cursor:pointer;font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+</style>
 </head><body>
 <nav><div class="wrap">
   <a class="name" href="/">Dylan Cantor</a>
@@ -119,7 +125,7 @@
     <span><b>Role</b><i>Design, wiring and firmware</i></span>
     <span><b>Course</b><i>Digital Electronics, NYU &middot; Steven Litt</i></span>
     <span><b>Date</b><i>December 2024</i></span>
-    <span><b>Links</b><i><a href="https://www.youtube.com/watch?v=DSkokOsfgj8" target="_blank" rel="noopener">Video demonstration</a></i></span>
+    <span><b>Links</b><i><a href="https://www.youtube.com/watch?v=DSkokOsfgj8" target="_blank" rel="noopener">Video demonstration</a> &middot; <a href="https://www.instagram.com/reel/DDuuhzGT1xm/" target="_blank" rel="noopener">Instagram reel</a></i></span>
   </div>
 </div></header>
 
@@ -141,13 +147,379 @@
     <li>The other two knobs each shape one drum: frequency, length, overtone level and pitch-mod depth.</li>
   </ul>
 
-  <h2>What changed along the way</h2>
+  <h2>Final project write-up</h2>
 
-  <p>The master control was supposed to be a flex sensor wrapped in silly putty. I got it working a few times, but the readings only covered part of the range and were not consistent, so I replaced it with a potentiometer.</p>
+  <p>This is the report I turned in with the project for Digital Electronics with Steven Litt on 8 December 2024.</p>
 
-  <p>The putty still shaped the sound design. I wanted something distorted and squishy, and the high-resonance filter with the bitcrusher on top gets there.</p>
+  <h3>Non-technical explanation</h3>
 
-  <p>I had also planned arcade buttons and a custom enclosure. I ran out of time for the enclosure and put the hours into making the instrument work reliably as it is.</p>
+  <p>My final project is an arcade game inspired synthesizer that, with the user control of a joystick, cycles through various melodic sequences. This melodic sequence is played by a synthesized saw tooth, backed by another sawtooth for an underlying bass. These two are put into a mixer routed into a delay with a quick delay time with various automations to simulate phasing. Along with this, there are two buttons which control a laser and kick drum sound. These are both connected to potentiometers that control the length, decay, and pitch amount. Initially I had planned for these to be triggered by arcade buttons, however, I wasn’t able to have finished the enclosure in time for the project.</p>
+  <p>The combination of the melodic sequence through the phasing and the overtop drum sound effects are routed into another mixer that then goes into a filter, bitcrusher, and then ultimately the output. The filter, bitcrush, and delay time of the synth is controlled by a single potentiometer. Initially, I had planned for this to be controlled by a flex sensor wrapped in silly putty. This played a role in sound design actually as I wanted to go with something that was distorted yet squishy. The high resonance filter helped obtain this squishy sound and the bitcrush topped it off with a distorted noisy element. I had gotten this to work with the putty and flex sensor a couple of times; however, the values weren’t very consistent which provided too much room for error and issues so I decided to ultimately scrap it for the sake of this project and replaced it with a potentiometer.</p>
+  <p>Overall my final project is a sawtooth melody sequencing synthesizer that is controlled by a joystick along with two drum sound effects that are controlled by buttons. With three knob controls, the synthesizer can produce a variety of different sounds and tones, making it an easy to use and fun musical instrument modeled and inspired by retro arcades and arcade sound effects.</p>
+
+  <h3>Technical explanation</h3>
+
+  <p>My Arcade Synth final project is wired up with 3 potentiometers, 2 buttons, and the arcade joystick. There is a potentiometer being read at pin A13. This is used to control the master effects on the synth and the drums including phasing, done through Teensy’s delay effect, filtering, and bit crushing. Then I have pots at A11 and A12 controlling the kick and laser sounds respectively. These control the frequency, length, level, and pitch depth for these sounds. Then there are buttons in pins 32 and 31 to trigger both of these drum sound effects. Lastly, I have pins 33, 34, 35, and 36 reserved for the arcade joystick. These pins are input pulldown which means they are on HIGH by default.</p>
+  <pre class="wcode"><code>#include &lt;Audio.h&gt;
+#include &lt;Wire.h&gt;
+#include &lt;SPI.h&gt;
+#include &lt;SD.h&gt;
+#include &lt;SerialFlash.h&gt;
+
+// GUItool: begin automatically generated code
+AudioSynthWaveform       waveform1;      //xy=208,116
+AudioSynthWaveform       waveform2;      //xy=212,193
+AudioMixer4              mixer1;         //xy=377,135
+AudioSynthSimpleDrum     drum1;          //xy=424,266
+AudioSynthSimpleDrum     drum2;          //xy=426,311
+AudioEffectDelay         delay1;         //xy=520,114
+AudioFilterStateVariable filter1;        //xy=646,255
+AudioMixer4              mixer2;         //xy=668,69
+AudioOutputI2S           i2s1;           //xy=794,134
+AudioEffectBitcrusher    bitcrusher1;    //xy=809,329
+AudioConnection          patchCord1(waveform1, 0, mixer1, 0);
+AudioConnection          patchCord2(waveform2, 0, mixer1, 2);
+AudioConnection          patchCord3(mixer1, delay1);
+AudioConnection          patchCord4(drum1, 0, mixer2, 2);
+AudioConnection          patchCord5(drum2, 0, mixer2, 3);
+AudioConnection          patchCord6(delay1, 0, mixer2, 0);
+AudioConnection          patchCord7(delay1, 1, mixer2, 1);
+AudioConnection          patchCord8(filter1, 0, bitcrusher1, 0);
+AudioConnection          patchCord9(mixer2, 0, filter1, 0);
+AudioConnection          patchCord10(bitcrusher1, 0, i2s1, 0);
+AudioConnection          patchCord11(bitcrusher1, 0, i2s1, 1);
+AudioControlSGTL5000     sgtl5000_1;     //xy=265,272
+// GUItool: end automatically generated code</code></pre>
+  <p>This is the top of my Arduino project. Using PJRC’s Audio System Design for the Teensy Audio Library I make all the audio connections. As shown in the diagram I created on the website, there are two waveform oscillators that go into an initial mixer. This is then routed into a three channel delay, with the outputs being on the first, second, and fourth delay output. The delays are then summed into a mixer combined with the drums that are generated with the drum synthesis that Teensy provides. All of this is then routed into a filter and then lastly into a bitcrusher before being sent to the master output.</p>
+  <pre class="wcode"><code>bool drumTwoLastButtonState = false;
+bool drumOneLastButtonState = false;
+bool drumOneButtonState = false;
+bool drumTwoButtonState =false;
+int drumButton1 = 32;
+int drumButton2 = 31;
+int buttonPin = 33;
+int buttonPin2 = 34;
+int buttonPin3 = 35;
+int buttonPin4 = 36;
+int count = 0;
+int current = 0;
+int melodies[8][3] = {
+ {261, 330, 392},
+ {349, 440, 523},
+ {392, 493, 587},
+ {440, 523, 659},
+ {392, 330, 261},
+ {523, 440, 349},
+ {587, 493, 392},
+ {659, 523, 440},
+};
+int bassNotes[8] = {
+ 130, 175, 196, 220, 130, 175, 196, 220
+};
+int stepLength = 200;
+int lastStepTime = 0;</code></pre>
+  <p>These are all of my variables. First I have the button states for my drum buttons. Then the button pins for the drums. I have current step and counter trackers via integers. Then I have an array of arrays of integer values. This is used for the frequencies and pitches of the melodies. I also have a separate array of integers for the bass notes. Lastly the step length and last step time are used for sequencing.</p>
+  <pre class="wcode"><code>void setup() {
+  AudioMemory(128);
+  sgtl5000_1.enable();
+  sgtl5000_1.volume(0.5);
+  waveform1.begin(WAVEFORM_SAWTOOTH);
+  waveform1.amplitude(0.2);
+  waveform2.begin(WAVEFORM_SAWTOOTH);
+  waveform2.amplitude(0.2);
+  pinMode(buttonPin, INPUT_PULLUP);
+  pinMode(buttonPin2, INPUT_PULLUP);
+  pinMode(buttonPin3, INPUT_PULLUP);
+  pinMode(buttonPin4, INPUT_PULLUP);
+}</code></pre>
+  <p>In the setup section of the project code I set the audio memory to be 128. This is to allocate more memory for the delay. sgt15000_1 enable and volume sets up the Teensy audio shield. The following code sets the waveform and amplitude for the melody and bass oscillators, waveform1 and waveform2 respectively. Both of which are sawtooth for a bright tone. Then the pinmodes are set for the arcade joystick. The joystick works through INPUT_PULLUP which sets the state of the pin to HIGH when no input is present and only once the joystick is pulled a certain direction does that button pin turn LOW.</p>
+  <pre class="wcode"><code>void checkDelay() {
+  float speed = map(analogRead(A13), 0, 1023, 0, 40);
+  uint8_t channel = 1;
+  delay1.delay(channel, speed);
+  speed = map(analogRead(A13), 0, 1023, 0, 30);
+  uint8_t channel2 = 2;
+  delay1.delay(channel2, speed);
+}</code></pre>
+  <p>My checkDelay() function works based on the main potentiometer, which controls and shapes the sound of the melody and drums combined. It sets the delay speed to be a mapped value of the pot at A13 to a range from 0 to 40. I then set each delay speed to the matching channel through the .delay() function of delay1. Since the memory allocation for this delay isn’t super large, the time only varies by a limited range, providing much more of a phasing effect rather than an audible delay or echo.</p>
+  <pre class="wcode"><code>void checkFilter() {
+  float freq = map(analogRead(A13), 0, 1023, 0, 20000);
+  float resonance = 20000;
+  filter1.resonance(resonance);
+  filter1.frequency(freq);
+}</code></pre>
+  <p>checkFilter() works in a similar way to checkDelay(), first gaining input from the potentiometer at A13, applying that to a value between 0 and 20K, then assigning a high value to the resonance. I then set both of these parameters to be assigned to filter1 through the .resonance() and .frequency() functions.</p>
+  <pre class="wcode"><code>void checkBitCrush() {
+  int bits = map(analogRead(A13), 100, 0, 0, 16);
+  bitcrusher1.bits(bits);
+  int sampleRate = map(analogRead(A13), 100, 0, 16, 44100);
+  bitcrusher1.sampleRate(sampleRate);
+}</code></pre>
+  <p>My checkBitCrush() function works by analyzing the same main potentiometer. It maps the potentiometer to values between 0 and 16. This controls the bits through the .bits() function. Then this same potentiometer is mapped between 16 and 44100 to control the sample rate through .sampleRate().</p>
+  <pre class="wcode"><code>void checkDrumOne() {
+  int frequency = map(analogRead(A11), 0, 1023, 0, 30);
+  drum1.frequency(frequency);
+  int32_t length = map(analogRead(A11), 0, 1023, 0, 2000);
+  drum1.length(length);
+  int level = map(analogRead(A11), 0, 1023, 0, 100);
+  drum1.secondMix(level);
+  int depth = map(analogRead(A11), 0, 1023, 0, 20);
+  drum1.pitchMod(depth);
+}
+
+void checkDrumTwo() {
+  int frequency = map(analogRead(A12), 0, 1023, 0, 10000);
+  drum2.frequency(frequency);
+  int32_t length = map(analogRead(A12), 0, 1023, 0, 10000);
+  drum2.length(length);
+  int level = map(analogRead(A12), 0, 1023, 0, 50000);
+  drum2.secondMix(level);
+  int depth = map(analogRead(A12), 0, 1023, 0, 100000);
+  drum2.pitchMod(depth);
+}</code></pre>
+  <p>The checkDrumOne() and checkDrumTwo() functions first read the input of A11 and A12, each controlling each respective drum sound, then map the value to 0 to 30 for frequency of drum1, and 0 to 10000 for drum2. This is using .frequency(). The length is also mapped from this same input being between 0 and 2000 and 0 and 10000 by the .length() function. The pot also controls the level of the overtone drum (0 to 100 and 0 to 50,000) with .secondMix(). Lastly the depth of the pitch changing is controlled through .pitchMod() with values between 0 and 20 and 0 and 100,000.</p>
+  <pre class="wcode"><code>void loop() {
+  checkDrumOne();
+  checkDrumTwo();
+  checkDelay();
+  checkFilter();
+  checkBitCrush();</code></pre>
+  <p>My main loop starts by cycling through checkDrumOne(), checkDrumTwo(), checkDelay(), checkFilter(), then checkBitCrush().</p>
+  <pre class="wcode"><code>if (millis() &gt; stepLength + lastStepTime) {
+   lastStepTime = millis();
+   count++;
+   if (count&gt;2) {
+     count=0;
+}</code></pre>
+  <p>This part of the code is responsible for the sequencing and time keeping of the synthesizer and melody. It utilizes millis(), which keeps track of how long the project has been running in milliseconds and compares this to stepLength and lastStepTime. The stepLength is set to 200 in this project. It then sets lastStepTime to be the millis() the moment after the comparison is evaluated as true. The count is then kept track of and incremented through a count integer variable. Once the count goes over 2 it is reset to 0. This is what's responsible for each of the three note melody sequences.</p>
+  <pre class="wcode"><code>  if ((digitalRead(buttonPin) == LOW) &amp;&amp; (digitalRead(buttonPin4) == LOW)) {
+     current = 4;
+   } else if ((digitalRead(buttonPin) == LOW) &amp;&amp; (digitalRead(buttonPin3) == LOW)) {
+     current = 5;
+   } else if ((digitalRead(buttonPin2) == LOW) &amp;&amp; (digitalRead(buttonPin3) == LOW)) {
+     current = 6;
+   } else if ((digitalRead(buttonPin2) == LOW) &amp;&amp; (digitalRead(buttonPin4) == LOW)) {
+     current = 7;
+
+   } else if (digitalRead(buttonPin) == LOW) {
+     current = 0;
+   } else if (digitalRead(buttonPin2) == LOW) {
+     current = 1;
+   } else if (digitalRead(buttonPin3) == LOW) {
+     current = 2;
+   } else if (digitalRead(buttonPin4) == LOW) {
+     current = 3;
+   }</code></pre>
+  <p>Here my code checks the joystick to control which sequence is being played. At the bottom are the general directions of each pin; however, the top lines including two button pin checks each evaluate if the joystick is in a corner (or if both pins are turned to LOW).</p>
+  <pre class="wcode"><code>   drumOneLastButtonState = drumOneButtonState;
+   drumOneButtonState = digitalRead(drumButton1);
+   if (drumOneLastButtonState == LOW and drumOneButtonState == HIGH) {
+     drumOneLastButtonState = !drumOneLastButtonState;
+     drum1.noteOn();
+     delay(5);
+   } else if (drumOneLastButtonState == HIGH and drumOneButtonState == LOW) {
+     delay(5);
+   }
+   drumTwoLastButtonState = drumTwoButtonState;
+   drumTwoButtonState = digitalRead(drumButton2);
+   if (drumTwoLastButtonState == LOW and drumTwoButtonState == HIGH) {
+     drumTwoLastButtonState = !drumTwoLastButtonState;
+     drum2.noteOn();
+     delay(5);
+   } else if (drumTwoLastButtonState == HIGH and drumTwoButtonState == LOW) {
+     delay(5);
+   }
+   waveform1.frequency(melodies[current][count]);
+   waveform2.frequency(bassNotes[current]);
+ }
+}</code></pre>
+  <p>This chunk of code uses lastButtonState code logic to accurately evaluate when the buttons are each triggered. Both if statements are checking the same thing for each button. It first sets the lastButtonState of the button to the current buttonState, reads the input of the button and assigns that to buttonState. It then evaluates if lastButtonState is LOW and the current buttonState is HIGH and if this is true it swaps the buttonState, triggers the drum, and delays 5 seconds. Lastly my code sets the frequencies of the melody and bass using the .frequency() function.</p>
+
+  <h3>Parts bought for the project</h3>
+
+  <p>Arcade Joystick: <a href="https://www.adafruit.com/product/480" target="_blank" rel="noopener">adafruit.com/product/480</a></p>
+  <p>I bought other parts but ultimately didn’t end up having enough time to make a custom enclosure for my arcade synthesizer.</p>
+
+  <h3>Problems I encountered</h3>
+
+  <p>When going about this project, I initially had much higher expectations for my end project than I ultimately accomplished; however, I still accomplished a super cool result that I am more than happy with in hindsight. The biggest issue I ran into was utilizing the flex sensor (wrapped in silly putty) in a way that produced consistent results. Oftentimes the values would be a selected range of the overall set range which prevented the synthesizer from producing the ultimate desired variety of sound. Ultimately, making this control into a potentiometer was somewhat of a creative sacrifice; however, the sound design choices were inspired by the putty as I wanted a squishy result from the combination of filtering, delay based phasing, and bit crushing. Along with this, I feel that my synth would have benefited from having its own enclosure as I’d be able to set up arcade buttons and slide potentiometers like what I had initially wanted to accomplish, but since I had to prioritize functionality and making sure the synth can work as it is, I in the end had to offer up this aspect of the project.</p>
+
+  <h3>Complete code</h3>
+
+  <details class="wfull"><summary>Show the full Arduino sketch</summary>
+  <pre class="wcode"><code>#include &lt;Audio.h&gt;
+#include &lt;Wire.h&gt;
+#include &lt;SPI.h&gt;
+#include &lt;SD.h&gt;
+#include &lt;SerialFlash.h&gt;
+
+// GUItool: begin automatically generated code
+AudioSynthWaveform       waveform1;      //xy=208,116
+AudioSynthWaveform       waveform2;      //xy=212,193
+AudioMixer4              mixer1;         //xy=377,135
+AudioSynthSimpleDrum     drum1;          //xy=424,266
+AudioSynthSimpleDrum     drum2;          //xy=426,311
+AudioEffectDelay         delay1;         //xy=520,114
+AudioFilterStateVariable filter1;        //xy=646,255
+AudioMixer4              mixer2;         //xy=668,69
+AudioOutputI2S           i2s1;           //xy=794,134
+AudioEffectBitcrusher    bitcrusher1;    //xy=809,329
+AudioConnection          patchCord1(waveform1, 0, mixer1, 0);
+AudioConnection          patchCord2(waveform2, 0, mixer1, 2);
+AudioConnection          patchCord3(mixer1, delay1);
+AudioConnection          patchCord4(drum1, 0, mixer2, 2);
+AudioConnection          patchCord5(drum2, 0, mixer2, 3);
+AudioConnection          patchCord6(delay1, 0, mixer2, 0);
+AudioConnection          patchCord7(delay1, 1, mixer2, 1);
+AudioConnection          patchCord8(filter1, 0, bitcrusher1, 0);
+AudioConnection          patchCord9(mixer2, 0, filter1, 0);
+AudioConnection          patchCord10(bitcrusher1, 0, i2s1, 0);
+AudioConnection          patchCord11(bitcrusher1, 0, i2s1, 1);
+AudioControlSGTL5000     sgtl5000_1;     //xy=265,272
+// GUItool: end automatically generated code
+
+bool drumTwoLastButtonState = false;
+bool drumOneLastButtonState = false;
+bool drumOneButtonState = false;
+bool drumTwoButtonState =false;
+int drumButton1 = 32;
+int drumButton2 = 31;
+int buttonPin = 33;
+int buttonPin2 = 34;
+int buttonPin3 = 35;
+int buttonPin4 = 36;
+int count = 0;
+int current = 0;
+int melodies[8][3] = {
+ {261, 330, 392},
+ {349, 440, 523},
+ {392, 493, 587},
+ {440, 523, 659},
+ {392, 330, 261},
+ {523, 440, 349},
+ {587, 493, 392},
+ {659, 523, 440},
+};
+int bassNotes[8] = {
+ 130, 175, 196, 220, 130, 175, 196, 220
+};
+int stepLength = 200;
+int lastStepTime = 0;
+
+void setup() {
+ AudioMemory(128);
+ sgtl5000_1.enable();
+ sgtl5000_1.volume(0.5);
+ waveform1.begin(WAVEFORM_SAWTOOTH);
+ waveform1.amplitude(0.2);
+ waveform2.begin(WAVEFORM_SAWTOOTH);
+ waveform2.amplitude(0.2);
+ pinMode(buttonPin, INPUT_PULLUP);
+ pinMode(buttonPin2, INPUT_PULLUP);
+ pinMode(buttonPin3, INPUT_PULLUP);
+ pinMode(buttonPin4, INPUT_PULLUP);
+}
+
+void loop() {
+ checkDrumOne();
+ checkDrumTwo();
+ checkDelay();
+ checkFilter();
+ checkBitCrush();
+ if (millis() &gt; stepLength + lastStepTime) {
+   lastStepTime = millis();
+   count++;
+   if (count&gt;2) {
+     count=0;
+   }
+   if ((digitalRead(buttonPin) == LOW) &amp;&amp; (digitalRead(buttonPin4) == LOW)) {
+     current = 4;
+   } else if ((digitalRead(buttonPin) == LOW) &amp;&amp; (digitalRead(buttonPin3) == LOW)) {
+     current = 5;
+   } else if ((digitalRead(buttonPin2) == LOW) &amp;&amp; (digitalRead(buttonPin3) == LOW)) {
+     current = 6;
+   } else if ((digitalRead(buttonPin2) == LOW) &amp;&amp; (digitalRead(buttonPin4) == LOW)) {
+     current = 7;
+
+   } else if (digitalRead(buttonPin) == LOW) {
+     current = 0;
+   } else if (digitalRead(buttonPin2) == LOW) {
+     current = 1;
+   } else if (digitalRead(buttonPin3) == LOW) {
+     current = 2;
+   } else if (digitalRead(buttonPin4) == LOW) {
+     current = 3;
+   }
+
+   drumOneLastButtonState = drumOneButtonState;
+   drumOneButtonState = digitalRead(drumButton1);
+   if (drumOneLastButtonState == LOW and drumOneButtonState == HIGH) {
+     drumOneLastButtonState = !drumOneLastButtonState;
+     drum1.noteOn();
+     delay(5);
+   } else if (drumOneLastButtonState == HIGH and drumOneButtonState == LOW) {
+     delay(5);
+   }
+   drumTwoLastButtonState = drumTwoButtonState;
+   drumTwoButtonState = digitalRead(drumButton2);
+   if (drumTwoLastButtonState == LOW and drumTwoButtonState == HIGH) {
+     drumTwoLastButtonState = !drumTwoLastButtonState;
+     drum2.noteOn();
+     delay(5);
+   } else if (drumTwoLastButtonState == HIGH and drumTwoButtonState == LOW) {
+     delay(5);
+   }
+   waveform1.frequency(melodies[current][count]);
+   waveform2.frequency(bassNotes[current]);
+ }
+
+}
+
+void checkDrumOne() {
+ int frequency = map(analogRead(A11), 0, 1023, 0, 30);
+ drum1.frequency(frequency);
+ int32_t length = map(analogRead(A11), 0, 1023, 0, 2000);
+ drum1.length(length);
+ int level = map(analogRead(A11), 0, 1023, 0, 100);
+ drum1.secondMix(level);
+ int depth = map(analogRead(A11), 0, 1023, 0, 20);
+ drum1.pitchMod(depth);
+}
+
+void checkDrumTwo() {
+ int frequency = map(analogRead(A12), 0, 1023, 0, 10000);
+ drum2.frequency(frequency);
+ int32_t length = map(analogRead(A12), 0, 1023, 0, 10000);
+ drum2.length(length);
+ int level = map(analogRead(A12), 0, 1023, 0, 50000);
+ drum2.secondMix(level);
+ int depth = map(analogRead(A12), 0, 1023, 0, 100000);
+ drum2.pitchMod(depth);
+}
+
+void checkDelay() {
+ float speed = map(analogRead(A13), 0, 1023, 0, 40);
+ uint8_t channel = 1;
+ delay1.delay(channel, speed);
+ speed = map(analogRead(A13), 0, 1023, 0, 30);
+ uint8_t channel2 = 2;
+ delay1.delay(channel2, speed);
+}
+
+void checkFilter() {
+ float freq = map(analogRead(A13), 0, 1023, 0, 20000);
+ float resonance = 20000;
+ filter1.resonance(resonance);
+ filter1.frequency(freq);
+}
+
+void checkBitCrush() {
+ int bits = map(analogRead(A13), 100, 0, 0, 16);
+ bitcrusher1.bits(bits);
+ int sampleRate = map(analogRead(A13), 100, 0, 16, 44100);
+ bitcrusher1.sampleRate(sampleRate);
+}</code></pre>
+  </details>
 
   <p class="links">Teensy &middot; Teensy Audio Library &middot; SGTL5000 audio shield &middot; C++ / Arduino &middot; Adafruit arcade joystick</p>
 </div></div>
