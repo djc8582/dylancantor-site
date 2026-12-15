@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2784,
+  "total": 2802,
   "age_dist": {
-   "18_21": 691,
-   "22_25": 600,
-   "26_30": 494,
-   "31_plus": 787
+   "18_21": 693,
+   "22_25": 603,
+   "26_30": 498,
+   "31_plus": 798
   },
-  "onboarded": 2467,
-  "signups_7d": 99,
-  "signups_30d": 672,
+  "onboarded": 2487,
+  "signups_7d": 98,
+  "signups_30d": 678,
   "top_schools": [
    {
     "users": 186,
@@ -104,11 +104,11 @@
     "month": "2026-10"
    },
    {
-    "count": 867,
+    "count": 866,
     "month": "2026-11"
    },
    {
-    "count": 385,
+    "count": 404,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 16,
-  "swipes_30d": 14195,
-  "messages_30d": 1691,
-  "applications_30d": 1501
+  "dau_7d_avg": 15,
+  "swipes_30d": 14075,
+  "messages_30d": 1703,
+  "applications_30d": 1496
  },
  "projects": {
-  "new_30d": 104,
+  "new_30d": 106,
   "top_tags": [
    {
     "tag": "film",
@@ -132,7 +132,7 @@
    },
    {
     "tag": "short film",
-    "count": 41
+    "count": 42
    },
    {
     "tag": "music",
@@ -151,12 +151,12 @@
     "count": 27
    },
    {
-    "tag": "writing",
+    "tag": "storytelling",
     "count": 26
    },
    {
-    "tag": "storytelling",
-    "count": 25
+    "tag": "writing",
+    "count": 26
    },
    {
     "tag": "comedy",
@@ -187,11 +187,11 @@
     "count": 16
    },
    {
-    "tag": "filmmaking",
+    "tag": "writer",
     "count": 14
    },
    {
-    "tag": "director",
+    "tag": "filmmaking",
     "count": 14
    },
    {
@@ -199,26 +199,26 @@
     "count": 14
    },
    {
-    "tag": "recording",
-    "count": 13
+    "tag": "director",
+    "count": 14
    },
    {
-    "tag": "writer",
+    "tag": "band",
     "count": 13
    }
   ],
-  "public_active": 425,
-  "distinct_creators": 311
+  "public_active": 429,
+  "distinct_creators": 315
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 648369,
+   "reach_30d": 627664,
    "views_30d": 0,
-   "followers_total": 15411,
-   "last_synced_day": "2026-12-13",
+   "followers_total": 15495,
+   "last_synced_day": "2026-12-15",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-14T07:23:40.87656+00:00"
+ "generated_at": "2026-12-15T07:23:40.949402+00:00"
 }
