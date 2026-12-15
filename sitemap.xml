@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dylancantor.com/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://dylancantor.com/img/photo-drums.jpg</image:loc></image:image>
     <image:image><image:loc>https://dylancantor.com/img/wsn-clubs.jpg</image:loc></image:image>
   </url>
@@ -21,6 +21,11 @@
     <loc>https://dylancantor.com/jamarama</loc>
     <lastmod>2026-11-08</lastmod>
     <image:image><image:loc>https://dylancantor.com/img/jamarama-hackathon.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dylancantor.com/arcade-synth</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://i.ytimg.com/vi/DSkokOsfgj8/hqdefault.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://dylancantor.com/ifeellike</loc>
@@ -77,7 +82,7 @@
   </url>
   <url>
     <loc>https://dylancantor.com/Cantor_Dylan_CV.pdf</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://dylancantor.com/Cantor_I-Feel-Like_IRCAM.pdf</loc>
