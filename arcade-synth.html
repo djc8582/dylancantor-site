@@ -149,7 +149,7 @@ details.wfull summary{cursor:pointer;font-family:"JetBrains Mono",monospace;font
 
   <h2>Final project write-up</h2>
 
-  <p>This is the report I turned in with the project for Digital Electronics with Steven Litt on 8 December 2024.</p>
+  <p>This is my report on the project, written for Digital Electronics with Steven Litt in December 2024.</p>
 
   <h3>Non-technical explanation</h3>
 
@@ -159,7 +159,7 @@ details.wfull summary{cursor:pointer;font-family:"JetBrains Mono",monospace;font
 
   <h3>Technical explanation</h3>
 
-  <p>My Arcade Synth final project is wired up with 3 potentiometers, 2 buttons, and the arcade joystick. There is a potentiometer being read at pin A13. This is used to control the master effects on the synth and the drums including phasing, done through Teensy’s delay effect, filtering, and bit crushing. Then I have pots at A11 and A12 controlling the kick and laser sounds respectively. These control the frequency, length, level, and pitch depth for these sounds. Then there are buttons in pins 32 and 31 to trigger both of these drum sound effects. Lastly, I have pins 33, 34, 35, and 36 reserved for the arcade joystick. These pins are input pulldown which means they are on HIGH by default.</p>
+  <p>My Arcade Synth final project is wired up with 3 potentiometers, 2 buttons, and the arcade joystick. There is a potentiometer being read at pin A13. This is used to control the master effects on the synth and the drums including phasing, done through Teensy’s delay effect, filtering, and bit crushing. Then I have pots at A11 and A12 controlling the kick and laser sounds respectively. These control the frequency, length, level, and pitch depth for these sounds. Then there are buttons in pins 32 and 31 to trigger both of these drum sound effects. Lastly, I have pins 33, 34, 35, and 36 reserved for the arcade joystick. These pins are input pull-ups, which means they read HIGH by default.</p>
   <pre class="wcode"><code>#include &lt;Audio.h&gt;
 #include &lt;Wire.h&gt;
 #include &lt;SPI.h&gt;
@@ -190,7 +190,7 @@ AudioConnection          patchCord10(bitcrusher1, 0, i2s1, 0);
 AudioConnection          patchCord11(bitcrusher1, 0, i2s1, 1);
 AudioControlSGTL5000     sgtl5000_1;     //xy=265,272
 // GUItool: end automatically generated code</code></pre>
-  <p>This is the top of my Arduino project. Using PJRC’s Audio System Design for the Teensy Audio Library I make all the audio connections. As shown in the diagram I created on the website, there are two waveform oscillators that go into an initial mixer. This is then routed into a three channel delay, with the outputs being on the first, second, and fourth delay output. The delays are then summed into a mixer combined with the drums that are generated with the drum synthesis that Teensy provides. All of this is then routed into a filter and then lastly into a bitcrusher before being sent to the master output.</p>
+  <p>This is the top of my Arduino project. Using PJRC’s Audio System Design for the Teensy Audio Library I make all the audio connections. As shown in the diagram I created on the website, there are two waveform oscillators that go into an initial mixer. This is then routed into a delay, with two of its outputs sent on to the next mixer. The delays are then summed into a mixer combined with the drums that are generated with the drum synthesis that Teensy provides. All of this is then routed into a filter and then lastly into a bitcrusher before being sent to the master output.</p>
   <pre class="wcode"><code>bool drumTwoLastButtonState = false;
 bool drumOneLastButtonState = false;
 bool drumOneButtonState = false;
@@ -232,7 +232,7 @@ int lastStepTime = 0;</code></pre>
   pinMode(buttonPin3, INPUT_PULLUP);
   pinMode(buttonPin4, INPUT_PULLUP);
 }</code></pre>
-  <p>In the setup section of the project code I set the audio memory to be 128. This is to allocate more memory for the delay. sgt15000_1 enable and volume sets up the Teensy audio shield. The following code sets the waveform and amplitude for the melody and bass oscillators, waveform1 and waveform2 respectively. Both of which are sawtooth for a bright tone. Then the pinmodes are set for the arcade joystick. The joystick works through INPUT_PULLUP which sets the state of the pin to HIGH when no input is present and only once the joystick is pulled a certain direction does that button pin turn LOW.</p>
+  <p>In the setup section of the project code I set the audio memory to be 128. This is to allocate more memory for the delay. sgtl5000_1 enable and volume sets up the Teensy audio shield. The following code sets the waveform and amplitude for the melody and bass oscillators, waveform1 and waveform2 respectively. Both of which are sawtooth for a bright tone. Then the pinmodes are set for the arcade joystick. The joystick works through INPUT_PULLUP which sets the state of the pin to HIGH when no input is present and only once the joystick is pulled a certain direction does that button pin turn LOW.</p>
   <pre class="wcode"><code>void checkDelay() {
   float speed = map(analogRead(A13), 0, 1023, 0, 40);
   uint8_t channel = 1;
@@ -333,7 +333,7 @@ void checkDrumTwo() {
    waveform2.frequency(bassNotes[current]);
  }
 }</code></pre>
-  <p>This chunk of code uses lastButtonState code logic to accurately evaluate when the buttons are each triggered. Both if statements are checking the same thing for each button. It first sets the lastButtonState of the button to the current buttonState, reads the input of the button and assigns that to buttonState. It then evaluates if lastButtonState is LOW and the current buttonState is HIGH and if this is true it swaps the buttonState, triggers the drum, and delays 5 seconds. Lastly my code sets the frequencies of the melody and bass using the .frequency() function.</p>
+  <p>This chunk of code uses lastButtonState code logic to accurately evaluate when the buttons are each triggered. Both if statements are checking the same thing for each button. It first sets the lastButtonState of the button to the current buttonState, reads the input of the button and assigns that to buttonState. It then evaluates if lastButtonState is LOW and the current buttonState is HIGH and if this is true it swaps the buttonState, triggers the drum, and delays 5 milliseconds. Lastly my code sets the frequencies of the melody and bass using the .frequency() function.</p>
 
   <h3>Parts bought for the project</h3>
 
