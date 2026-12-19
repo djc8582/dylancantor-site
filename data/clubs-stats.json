@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2833,
+  "total": 2840,
   "age_dist": {
    "18_21": 696,
-   "22_25": 614,
-   "26_30": 505,
-   "31_plus": 807
+   "22_25": 615,
+   "26_30": 506,
+   "31_plus": 811
   },
-  "onboarded": 2516,
-  "signups_7d": 82,
-  "signups_30d": 646,
+  "onboarded": 2520,
+  "signups_7d": 83,
+  "signups_30d": 639,
   "top_schools": [
    {
     "users": 187,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 435,
+    "count": 442,
     "month": "2026-12"
    }
   ]
@@ -119,12 +119,12 @@
  ],
  "activity": {
   "dau_7d_avg": 13,
-  "swipes_30d": 13443,
-  "messages_30d": 1645,
-  "applications_30d": 1353
+  "swipes_30d": 13189,
+  "messages_30d": 1620,
+  "applications_30d": 1339
  },
  "projects": {
-  "new_30d": 104,
+  "new_30d": 101,
   "top_tags": [
    {
     "tag": "film",
@@ -213,12 +213,12 @@
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 567887,
+   "reach_30d": 563298,
    "views_30d": 0,
-   "followers_total": 15613,
-   "last_synced_day": "2026-12-18",
+   "followers_total": 15655,
+   "last_synced_day": "2026-12-19",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-18T07:23:42.153037+00:00"
+ "generated_at": "2026-12-19T07:23:58.668496+00:00"
 }
