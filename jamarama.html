@@ -136,7 +136,7 @@
       <span class="lc-th"><picture><source type="image/avif" srcset="opt/jamarama-avatars.0db7d293-96.avif 96w, opt/jamarama-avatars.0db7d293-174.avif 174w" sizes="42px"><source type="image/webp" srcset="opt/jamarama-avatars.0db7d293-96.webp 96w, opt/jamarama-avatars.0db7d293-174.webp 174w" sizes="42px"><img src="img/jamarama-avatars.png?v22" width="400" height="400" alt="" loading="lazy" decoding="async"></picture></span>
       <span class="lc-tx">
         <span class="lc-t">Play Jamarama live</span>
-        <span class="lc-d">Open it on a laptop, then scan the QR code with one to three phones. No phone? Open the join page in a second window.</span>
+        <span class="lc-d">Open it on a laptop, then scan the QR code with one to three phones. No phone? Open the join page in a second window. The hosted demo is the band only; the Magenta texture layer runs on an Apple Silicon Mac.</span>
         <span class="lc-u">jamarama.dylancantor.com &#8599;</span>
       </span>
     </a>
@@ -145,12 +145,12 @@
   <ul class="points">
     <li>Master clock lives in the host browser and fans beats to phones over WebSocket; phones are thin controllers.</li>
     <li>The lead keyboard fires a local tone in <strong>under 20&nbsp;ms</strong>, so playing never waits on a network round trip.</li>
-    <li>I measured the generative model for tempo stability first. It <strong>drifts within ~30 seconds</strong>, because it has no tempo input at all, so I took it off the clock entirely: a deterministic clock-locked band wrapped in an arhythmic texture layer that floats off the grid, where drift is inaudible.</li>
+    <li>We measured the generative model for tempo stability first. It <strong>drifts within ~30 seconds</strong>, because it has no tempo input at all, so we took it off the clock entirely: a deterministic clock-locked band wrapped in an arhythmic texture layer that floats off the grid, where drift is inaudible.</li>
     <li>That layer runs <strong>Magenta RealTime 2 on-device via MLX at ~2.37&times; real-time</strong>, conditioned on blended player taste, live chord, and crowd energy.</li>
   </ul>
 
   <div class="callout">
-    <p>The constraint that mattered was not what the model could generate. It was what the model could generate <em>in time</em>, and I only knew that because I measured it first.</p>
+    <p>The constraint that mattered was not what the model could generate. It was what the model could generate <em>in time</em>, and we only knew that because we measured it first.</p>
   </div>
 
   <h2>What the texture layer is for</h2>

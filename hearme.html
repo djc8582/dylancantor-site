@@ -75,7 +75,7 @@
    "@id": "https://dylancantor.com/hearme#work",
    "name": "HearMe",
    "alternateName": "HearMe Music",
-   "description": "You play something and a model builds an arrangement around it. Record something, play the on-screen keyboard, or type lyrics; the stems come back separate, with a chord track and lyrics lined up to the same timeline, and a play-along mode on top.",
+   "description": "You play something and a model builds a song around it. Write lyrics and add a recording, an audio file, or a keyboard part; the stems come back separate, with a chord track and lyrics lined up to the same timeline, and a play-along mode on top.",
    "operatingSystem": "iOS",
    "applicationCategory": "MusicApplication",
    "url": "https://apps.apple.com/us/app/hearme-music/id6812032477",
@@ -139,7 +139,7 @@
 
 <div class="body-copy"><div class="wrap">
   <p>HearMe is a research project in Gil Weinberg&rsquo;s group at the Georgia Tech Center for Music Technology, a lab whose work has long been about widening who gets to be musically creative. Generative music models usually take a text prompt and hand back a finished track, which leaves the musician with little of their own in the result. HearMe tests the opposite arrangement: the model is conditioned on what someone actually played or sang, and it builds around that material rather than replacing it.</p>
-  <p>The research runs through a working instrument. Record something, play the on-screen keyboard, or type lyrics, and the system returns an arrangement built around it. The stems come back separate so you can solo and mute them, with a chord track and lyrics lined up to the same timeline, and a play-along mode on top. It is released on the App Store so the approach can be tried by real musicians, not only in the lab.</p>
+  <p>The research runs through a working instrument. Write lyrics and add at least one thing you played (a recording, an audio file, or a part on the on-screen keyboard), and the system returns a full song built around it. The stems come back separate so you can solo and mute them, with a chord track and lyrics lined up to the same timeline, and a play-along mode on top. It is released on the App Store so the approach can be tried by real musicians, not only in the lab.</p>
 
   <div class="linkcards">
     <a class="lc lc-store" href="https://apps.apple.com/us/app/hearme-music/id6812032477" target="_blank" rel="noopener">
@@ -172,19 +172,21 @@
   <p>Can a generative model take a musician&rsquo;s own performance as its input and return something they still hear as theirs? Putting human input at the center changes what the system has to get right. The arrangement has to follow the timing, harmony and words of the original, and the musician has to be able to pull it apart, play along with it and try again.</p>
 
   <h2>How it works</h2>
-  <p>The generative model runs as a service at the Center for Music Technology. The client sends up a performance: recorded audio, MIDI captured from the keyboard, or typed lyrics. Nobody types a prompt. The conditioning signal is whatever the musician actually played, which is the premise the research tests.</p>
+  <p>The lab runs the generation server at the Center for Music Technology, built on open models: SongBloom generates the song, Demucs splits it into stems, and dedicated models estimate chords and beats. The client sends up lyrics plus a performance: recorded or uploaded audio, or MIDI captured from the keyboard. Nobody types a prompt. The conditioning signal is whatever the musician actually played, which is the premise the research tests.</p>
 
-  <p>Chord estimation and lyric alignment come back with the audio. Both are music information retrieval problems in their own right, and the client has to trust their timing closely enough that a musician can scrub, loop and play along against them.</p>
+  <p>Chords, beats and lyric timing come back with the song. Both are music information retrieval problems in their own right, and the client has to trust their timing closely enough that a musician can scrub, loop and play along against them.</p>
 
   <h2>My part</h2>
-  <p>As a research intern I built the iOS system that musicians use to take part in the research. Most of the engineering sits in the gaps around inference. A generation takes long enough that you cannot leave someone watching a spinner, so the request goes to a background watcher that survives the app being suspended and reports back when the result lands. The stems arrive as separate files and have to be scheduled sample-accurately against one transport, or they drift away from the chord and lyric tracks they are supposed to agree with. Results are versioned per project, so two attempts at the same idea can sit side by side.</p>
+  <p>Other members of the lab built the web app. I joined in May 2026 to build the iPhone app, and I&rsquo;m its only engineer. It&rsquo;s React Native, and almost every screen follows the web app while living within what a phone can do.</p>
+  <p>Some of that is memory. The stem server returns stems uncompressed, around 150 to 200&nbsp;MB for a full song, which a phone can&rsquo;t hold. When the server&rsquo;s whole-song pass isn&rsquo;t available, the app walks the song in 15-second windows. Demucs separates each window on its own, which left a click at every boundary, so the windows overlap and the joins are crossfaded. Windows go one at a time, and a window whose stems don&rsquo;t add back up to its audio is sent again. Some of it is timing. The count-in, metronome and recorder run on the audio clock, with the phone&rsquo;s input and output latency measured and compensated, so a note lands where it was played. Stems start in step with the mix and are kept there by a drift correction.</p>
+  <p>A generation takes long enough that you can&rsquo;t leave someone watching a spinner, so it keeps running in the background and sends a notification when the song is ready. Results are versioned per project, so two attempts at the same idea can sit side by side. I also ported Shaia, the lab&rsquo;s xylophone-playing robot, as a 3D version that dances to your song, plays its melody on the bars, and can copy your head and mouth through the front camera, using Apple&rsquo;s face tracking on phones that can&rsquo;t run the web&rsquo;s.</p>
 
   <h2>The system</h2>
 
   <ul class="points">
-    <li>Web-Audio-style playback engine in React Native with <strong>sample-accurate scheduling</strong> for the piano and drum interfaces, plus offline MIDI rendering of results.</li>
-    <li>Full input path into the generation service: recording, upload, keyboard capture, lyric entry. A background watcher survives app suspension.</li>
-    <li>Result view: one transport across stems, chords, lyrics and play-along, with per-project version history.</li>
+    <li>Web-Audio-style engine (react-native-audio-api) with <strong>sample-accurate scheduling</strong> for the piano and drums, audio-clock count-in and recording with latency compensation, and offline MIDI rendering.</li>
+    <li>Full input path into the generation server: recording, upload, keyboard capture, lyric entry. Generation keeps running in the background with a ready notification.</li>
+    <li>Result view: stems, lyrics, chords and a play-along Playground on one pinned transport, with per-project version history, plus the 3D Shaia.</li>
   </ul>
 
   <div class="shots">
