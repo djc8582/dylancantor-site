@@ -1,6 +1,6 @@
 \documentclass[letterpaper,11pt]{article}
 \usepackage{latexsym}
-\usepackage[letterpaper,margin=0.7in]{geometry}
+\usepackage[letterpaper,margin=0.66in]{geometry}
 \usepackage{titlesec}
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{enumitem}
@@ -68,7 +68,7 @@
   \cvListEnd
 
 \vspace{2pt}
-\noindent\textbf{Relevant coursework.} Fundamentals of Digital Signal Theory \& Lab; Artificial Intelligence; Computer Systems Organization; Data Structures; Algorithms; Linear Algebra; Discrete Math; Calculus I--II; Analog \& Digital Electronics with labs; Analog \& Digital Recording; MIDI Technology II. \textit{In progress:} Operating Systems; Probability \& Statistics. \textit{Spring:} Machine Learning; NLP; Calculus III.
+\noindent\textbf{Relevant coursework.} Fundamentals of Digital Signal Theory \& Lab; Artificial Intelligence; Computer Systems Organization; Data Structures; Algorithms; Linear Algebra; Discrete Math; Calculus I--II; Analog Electronics \& Lab; Digital Electronics \& Lab; Analog \& Digital Recording; MIDI Technology II. \textit{In progress:} Operating Systems; Probability \& Statistics. \textit{Spring:} Machine Learning; NLP; Calculus III.
 
 \section{Research Experience}
   \cvListStart
@@ -76,10 +76,11 @@
       {Research Team Member, Georgia Tech Center for Music Technology}{May 2026 -- Present}
       {Gil Weinberg's research group}{Atlanta, GA (remote)}
       \cvItemsStart
-        \cvItem{Sole iOS engineer on HearMe, a shipped app that generates a full arrangement from a musician's own playing. Joined for a 150-hour summer term and stayed on.}
-        \cvItem{Built the piano roll and recorder: a multi-touch keyboard, note editing, count-in, and key and scale filtering, with note scheduling moved onto the audio hardware clock so notes land where they were played.}
-        \cvItem{Rebuilt the web app's visualizers for the phone, and built the chord sheet, pitch tracking, and bass and melody line views that show how a result relates to what was played.}
-        \cvItem{Built community and sharing on the phone first and then added it to the web studio. Run generation in the background so a song finishes and notifies after the user leaves the app.}
+        \cvItem{Sole engineer on the iPhone app (on the App Store) for HearMe, the lab's system that generates a full song from a musician's playing and lyrics. Joined for a 150-hour summer term and stayed on.}
+        \cvItem{Built on-phone stem analysis for songs too large for a phone to hold: 15-second windows with overlapped, crossfaded joins, and pitch tracking rewritten with FFT autocorrelation, about 5x faster.}
+        \cvItem{Built the piano roll and recorder: a multi-touch keyboard, note editing, count-in, and key and scale filtering, with recording and the metronome on the audio clock, latency compensated.}
+        \cvItem{Rebuilt the web app's visualizers for the phone, with the chord sheet and bass and melody line views.}
+        \cvItem{Built community and sharing, phone first and then web, and background generation with a notification.}
       \cvItemsEnd
   \cvListEnd
 
@@ -89,22 +90,23 @@
       {\textbf{Arcade Synth}, hardware synthesizer on a Teensy microcontroller \quad\href{https://www.youtube.com/watch?v=DSkokOsfgj8}{[video]}}{2024}
       \cvItemsStart
         \cvItem{Built a standalone digital synthesizer on a Teensy with the Teensy Audio Library and an SGTL5000 codec: an arcade joystick selects among eight sawtooth melody-and-bass sequences, and two buttons trigger synthesized kick and laser drum voices.}
-        \cvItem{Wired the full input and signal chain by hand: pull-up joystick and button inputs, three potentiometers, and an oscillator path through a mixer, delay-based phasing, a resonant state-variable filter, and a bitcrusher to the output. Final project for Analog \& Digital Electronics. \textit{Teensy, C++, Arduino.}}
+        \cvItem{Wired the full input and signal chain by hand: pull-up joystick and button inputs, three potentiometers, and an oscillator path through a mixer, delay-based phasing, a resonant state-variable filter, and a bitcrusher to the output. Final project for Digital Electronics. \textit{Teensy, C++, Arduino.}}
       \cvItemsEnd
     \vspace{3pt}
     \cvProject
-      {\textbf{Jamboree}, multiplayer jam app for iPhone, on the App Store}{2026 -- Present}
+      {\textbf{Jamboree}, multiplayer jam app for iPhone, on the App Store}{March 2026 -- Present}
       \cvItemsStart
-        \cvItem{Friends join a session with a code and jam on phone instruments. Phones connect peer to peer over WebRTC and each one synthesizes its own sound, so no audio crosses the network.}
-        \cvItem{A shared clock built from ping samples keeps loops in time across phones. Opt-in research logging records played notes with timestamps and measured network latency.}
-        \cvItem{Senior capstone, advised by Dr. Magdalena Fuentes with Isabel Diaz-Cassou as instructor: a looper that learns how a player varies a part, as a first step toward predicting notes to cover latency. In progress. \textit{React Native, Expo, WebRTC.}}
+        \cvItem{Friends join with a code and jam on phone instruments. Each phone synthesizes its own sound, and only note events cross the network, through a relay I wrote on Cloudflare Workers.}
+        \cvItem{The relay keeps a shared clock from ping samples so loops stay in time across phones. Opt-in research logging records played notes with timestamps and measured network latency.}
+        \cvItem{Reproduced and patched bugs in the audio library's C++ core; made its convolution about 8x cheaper.}
+        \cvItem{Senior capstone, advised by Dr. Magdalena Fuentes with Isabel Diaz-Cassou as instructor: a looper that learns how a player varies a part, as a first step toward predicting notes to cover latency. In progress. \textit{React Native, Expo, TypeScript, C++, Cloudflare Workers, WebSocket.}}
       \cvItemsEnd
     \vspace{3pt}
     \cvProject
       {\textbf{Jamarama}, real-time multiplayer jam system; Winner, Audiotool Challenge}{June 2026}
       \cvItemsStart
         \cvItem{Built with Sai Nellutla at the Google DeepMind Magenta hackathon, where I led the audio architecture. Two to four players each control one part of a shared track from their phones.}
-        \cvItem{Measured that the generative model drifts off tempo within about 30 seconds, so kept the band on a deterministic master clock and ran Magenta RealTime 2 on-device as a free-running texture layer. This project grew into Jamboree. \textit{Tone.js, WebSocket, Node, Python, MLX.}}
+        \cvItem{We measured that the generative model drifts off tempo within about 30 seconds, so the band runs on a master clock with Magenta RealTime 2 on-device as a texture layer. Grew out of Jamboree. \textit{Tone.js, WebSocket, Node, Python, MLX.}}
       \cvItemsEnd
     \vspace{3pt}
     \cvProject
@@ -147,7 +149,7 @@
 
 \section{Technical Skills}
 \vspace{2pt}
-\noindent\textbf{Audio and DSP:} Max/MSP, RNBO, Web Audio API, JUCE, Accelerate/vDSP, HRTF and ambisonic rendering, real-time audio. \textbf{Languages:} Python, TypeScript, Swift, C++. \textbf{Frameworks and tools:} React Native, Node, Supabase, WebRTC, Git, Reaper, Ableton.
+\noindent\textbf{Audio and DSP:} Max/MSP, RNBO, Web Audio API, JUCE, Accelerate/vDSP, HRTF and ambisonic rendering, real-time audio. \textbf{Languages:} Python, TypeScript, Swift, C++. \textbf{Frameworks and tools:} React Native, Node, Supabase, Cloudflare Workers, WebSocket, Git, Reaper, Ableton.
 
 \label{LastPage}
 \end{document}
