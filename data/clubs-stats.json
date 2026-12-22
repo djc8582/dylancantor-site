@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2864,
+  "total": 2871,
   "age_dist": {
-   "18_21": 703,
-   "22_25": 619,
-   "26_30": 507,
-   "31_plus": 822
+   "18_21": 704,
+   "22_25": 620,
+   "26_30": 508,
+   "31_plus": 825
   },
-  "onboarded": 2542,
-  "signups_7d": 81,
-  "signups_30d": 628,
+  "onboarded": 2548,
+  "signups_7d": 70,
+  "signups_30d": 615,
   "top_schools": [
    {
     "users": 187,
@@ -22,6 +22,10 @@
    {
     "users": 7,
     "school": "Fordham"
+   },
+   {
+    "users": 4,
+    "school": "USC"
    },
    {
     "users": 3,
@@ -38,10 +42,6 @@
    {
     "users": 3,
     "school": "The New School"
-   },
-   {
-    "users": 3,
-    "school": "USC"
    },
    {
     "users": 2,
@@ -72,7 +72,7 @@
     "school": "Emerson"
    }
   ],
-  "with_school": 277,
+  "with_school": 278,
   "schools_total": 62,
   "signups_by_month": [
    {
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 466,
+    "count": 473,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 13,
-  "swipes_30d": 12193,
-  "messages_30d": 1528,
-  "applications_30d": 1278
+  "dau_7d_avg": 12,
+  "swipes_30d": 12146,
+  "messages_30d": 1514,
+  "applications_30d": 1271
  },
  "projects": {
-  "new_30d": 93,
+  "new_30d": 92,
   "top_tags": [
    {
     "tag": "film",
@@ -144,7 +144,7 @@
    },
    {
     "tag": "photography",
-    "count": 30
+    "count": 31
    },
    {
     "tag": "actors",
@@ -152,7 +152,7 @@
    },
    {
     "tag": "writing",
-    "count": 27
+    "count": 28
    },
    {
     "tag": "storytelling",
@@ -207,18 +207,18 @@
     "count": 14
    }
   ],
-  "public_active": 440,
-  "distinct_creators": 325
+  "public_active": 442,
+  "distinct_creators": 327
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 590965,
+   "reach_30d": 609977,
    "views_30d": 0,
-   "followers_total": 15738,
-   "last_synced_day": "2026-12-21",
+   "followers_total": 15778,
+   "last_synced_day": "2026-12-22",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-21T07:23:37.98341+00:00"
+ "generated_at": "2026-12-22T07:23:37.16886+00:00"
 }
