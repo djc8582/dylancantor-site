@@ -1,15 +1,15 @@
 {
  "users": {
-  "total": 2960,
+  "total": 2977,
   "age_dist": {
-   "18_21": 712,
-   "22_25": 641,
-   "26_30": 527,
-   "31_plus": 862
+   "18_21": 713,
+   "22_25": 647,
+   "26_30": 529,
+   "31_plus": 869
   },
-  "onboarded": 2634,
-  "signups_7d": 98,
-  "signups_30d": 603,
+  "onboarded": 2650,
+  "signups_7d": 108,
+  "signups_30d": 609,
   "top_schools": [
    {
     "users": 190,
@@ -108,7 +108,7 @@
     "month": "2026-11"
    },
    {
-    "count": 564,
+    "count": 581,
     "month": "2026-12"
    }
   ]
@@ -118,13 +118,13 @@
   "instagram numbers are from the nightly Meta sync; follower_total is the latest synced day"
  ],
  "activity": {
-  "dau_7d_avg": 17,
-  "swipes_30d": 11261,
-  "messages_30d": 1410,
-  "applications_30d": 1168
+  "dau_7d_avg": 18,
+  "swipes_30d": 11388,
+  "messages_30d": 1403,
+  "applications_30d": 1198
  },
  "projects": {
-  "new_30d": 97,
+  "new_30d": 96,
   "top_tags": [
    {
     "tag": "film",
@@ -132,7 +132,7 @@
    },
    {
     "tag": "short film",
-    "count": 48
+    "count": 47
    },
    {
     "tag": "music",
@@ -148,7 +148,7 @@
    },
    {
     "tag": "actors",
-    "count": 32
+    "count": 31
    },
    {
     "tag": "writing",
@@ -196,29 +196,29 @@
    },
    {
     "tag": "writer",
-    "count": 16
-   },
-   {
-    "tag": "band",
-    "count": 14
+    "count": 15
    },
    {
     "tag": "filming",
     "count": 14
+   },
+   {
+    "tag": "director",
+    "count": 14
    }
   ],
-  "public_active": 457,
+  "public_active": 454,
   "distinct_creators": 340
  },
  "instagram": [
   {
    "username": "clubs.create",
-   "reach_30d": 468002,
+   "reach_30d": 467424,
    "views_30d": 0,
-   "followers_total": 16077,
-   "last_synced_day": "2026-12-28",
+   "followers_total": 16145,
+   "last_synced_day": "2026-12-29",
    "profile_views_30d": 0
   }
  ],
- "generated_at": "2026-12-28T07:23:47.399573+00:00"
+ "generated_at": "2026-12-29T07:23:37.394242+00:00"
 }
